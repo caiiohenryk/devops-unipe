@@ -10,6 +10,7 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
+
 @RestController
 @RequestMapping("/api/materias")
 @RequiredArgsConstructor
@@ -55,4 +56,10 @@ public class MateriaController {
     public void deletar(@PathVariable Long id) {
         materiaService.deletar(id);
     }
+
+    @GetMapping("teste-1")
+    public String getMethodName(@RequestParam String param) {
+        return "Testando haha: " + param;
+    }
+    
 }
