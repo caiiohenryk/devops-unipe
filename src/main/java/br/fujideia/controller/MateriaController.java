@@ -61,7 +61,7 @@ public class MateriaController {
 
     @GetMapping("teste-1")
     public String getMethodName(@RequestParam String param) {
-        return new String("Testando haha");
+        return "Testando haha: " + param;
     }
     
 }
